@@ -1,0 +1,14 @@
+
+__pycache__/
+*.pyc
+.venv/
+venv/
+runs/
+train/
+valid/
+test/
+Geometric Shape Recognition.v1i.yolov8/
+yolov8n.pt
+yolov8n-seg.pt
+last.pt
+.vscode/
