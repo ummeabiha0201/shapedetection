@@ -1,0 +1,13 @@
+train: train/images
+val: valid/images
+test: test/images
+
+nc: 10
+names: ['Circle', 'Ellipse', 'Hexagon', 'Pentagon', 'Quatrefoil', 'Rectangle', 'Rhombus', 'Square', 'Star', 'Triangle']
+
+roboflow:
+  workspace: prutengiz
+  project: geometric-shape-recognition
+  version: 1
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/prutengiz/geometric-shape-recognition/dataset/1
